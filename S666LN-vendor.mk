@@ -880,10 +880,8 @@ PRODUCT_PACKAGES += \
     libnpagent_server \
     libnvram \
     libnvram_sec \
-    libperfctl_vendor \
     libpixelflinger \
     libpn557_fw \
-    libpower_timer \
     libpqframework \
     libratconfig \
     librgbwlightsensor \
@@ -919,7 +917,7 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_nn \
     libvpu \
     libvpu5 \
-    libwifi-hal-mtk \
+    libwpa_client \
     libwpfa \
     libwvhidl \
     arm.graphics-V3-ndk \
@@ -1372,8 +1370,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.neuropilot.agent@1.2 \
     vendor.mediatek.hardware.nvram@1.0 \
     vendor.mediatek.hardware.nvram@1.1 \
-    vendor.mediatek.hardware.power@1.1 \
-    vendor.mediatek.hardware.power@2.0 \
     vendor.mediatek.hardware.pq@2.0 \
     vendor.mediatek.hardware.pq@2.1 \
     vendor.mediatek.hardware.pq@2.10 \
