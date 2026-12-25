@@ -901,7 +901,6 @@ PRODUCT_PACKAGES += \
     libtranslator_utils \
     libtranssion_forkexecwrap \
     libtrm \
-    libudf \
     liburee_meta_drmkeyinstall \
     libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
     libvia-ril \
